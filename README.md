@@ -49,7 +49,7 @@ To build the live dashboard, follow [`DOMO_BUILD_GUIDE.md`](DOMO_BUILD_GUIDE.md)
 ```
 
 ## Related projects
-- [payments-reconciliation-data-quality](https://github.com/YOUR_GITHUB_USERNAME/payments-reconciliation-data-quality): automated ledger vs settlement reconciliation (Alteryx, SQL, Excel)
-- [ops-volume-forecasting-staffing](https://github.com/YOUR_GITHUB_USERNAME/ops-volume-forecasting-staffing): volume forecast and staffing what-if model
+- [payments-reconciliation-data-quality](https://github.com/JavvajiVarun/payments-reconciliation-data-quality): automated ledger vs settlement reconciliation (Alteryx, SQL, Excel)
+- [ops-volume-forecasting-staffing](https://github.com/JavvajiVarun/ops-volume-forecasting-staffing): volume forecast and staffing what-if model
 
 *All data is synthetic. No real customer or bank data is used.*
