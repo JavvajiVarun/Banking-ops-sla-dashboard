@@ -5,7 +5,9 @@
 An end-to-end analytics project for a bank's operations team (Wealth, Corporate, Commercial & Institutional Banking).
 It answers one question for leadership: **where are we missing SLA, why, and what should we do about it?**
 
-![Dashboard preview](outputs/dashboard_preview.png)
+![DOMO dashboard](outputs/domo_dashboard.png)
+
+*Charts built in DOMO from the KPI views in this repo. SLA attainment is a Beast Mode calculated field.*
 
 ## Key finding
 - **ACH Returns** SLA attainment fell from **89.6% → 66.0%** after July 2026. Every other product stayed within 1 point.
